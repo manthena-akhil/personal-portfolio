@@ -1,0 +1,4 @@
+{
+"name":"portfolio-backend",
+"dependencies":{"cors":"^2.8.5","express":"^4.21.0","mongoose":"^8.0.0","dotenv":"^16.0.0"}
+}
